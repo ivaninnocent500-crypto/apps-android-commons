@@ -6,159 +6,421 @@
   <string name="commons_logo">Commons Logo</string>
   <string name="commons_website">Commons Website</string>
   <string name="exit_location_picker">Exit location picker</string>
+
+  <!-- Used on the upload confirmation screen as the primary action button. -->
   <string name="submit">Submit</string>
+
+  <!-- Button in the contributions list to add another description for a media file. -->
   <string name="add_another_description">Add another description</string>
+
+  <!-- Floating action button label to start a new upload. -->
   <string name="add_new_contribution">Add new contribution</string>
+
+  <!-- Menu item to start upload by taking a photo with the in-app camera. -->
   <string name="add_contribution_from_camera">Add contribution from camera</string>
+
+  <!-- Menu item to start upload by picking existing photos from the device gallery. -->
   <string name="add_contribution_from_photos">Add contribution from Photos</string>
+
+  <!-- Menu item to start upload by picking from previously uploaded contributions (custom selector). -->
   <string name="add_contribution_from_contributions_gallery">Add contribution from previous contributions gallery</string>
+
+  <!-- Title for the captions section in the media details view. -->
   <string name="show_captions">Captions</string>
+
+  <!-- Accessibility description for a row showing a language in the captions list. -->
   <string name="row_item_language_description">Language Description</string>
+
+  <!-- Label for a caption entry in the captions list. -->
   <string name="row_item_caption">Caption</string>
+
+  <!-- Label for the description field in the captions list. -->
   <string name="show_captions_description">Description</string>
+
+  <!-- Accessibility description for an image thumbnail in the nearby places list. -->
   <string name="nearby_row_image">Image</string>
+
+  <!-- Button to show all nearby places (filter reset). -->
   <string name="nearby_all">All</string>
+
+  <!-- Button to toggle the nearby filter panel (expand/collapse). -->
   <string name="nearby_filter_toggle">Toggle Up</string>
+
+  <!-- Placeholder for the search input in the nearby filter. -->
   <string name="nearby_filter_search">Search View</string>
+
+  <!-- Label for a filter that shows the state of a place (exists, needs photo, etc.). -->
   <string name="nearby_filter_state">Place State</string>
+
+  <!-- Title for the home screen widget that shows the picture of the day. -->
   <string name="appwidget_img">Pic of the Day</string>
 
   <!--Other strings-->
+
+  <!-- Notification text showing number of files currently uploading. -->
   <plurals name="uploads_pending_notification_indicator">
     <item quantity="one">%1$d file uploading</item>
     <item quantity="other">%1$d files uploading</item>
   </plurals>
+
+  <!-- Subtitle for contributions list showing count in parentheses. -->
   <plurals name="contributions_subtitle">
     <item quantity="one">(%1$d)</item>
     <item quantity="other">(%1$d)</item>
   </plurals>
+
+  <!-- Title shown while uploads are being prepared. -->
   <string name="starting_uploads">Starting Uploads</string>
+
+  <!-- Notification text while multiple uploads are being processed. -->
   <plurals name="starting_multiple_uploads">
     <item quantity="one">Processing %1$d upload</item>
     <item quantity="other">Processing %1$d uploads</item>
   </plurals>
+
+  <!-- Title for a notification about multiple uploads. -->
   <plurals name="multiple_uploads_title">
     <item quantity="one">%1$d upload</item>
     <item quantity="other">%1$d uploads</item>
   </plurals>
+
+  <!-- Summary text for license selection when uploading one or multiple files. -->
   <plurals name="share_license_summary">
     <item quantity="one">This image will be licensed under %1$s</item>
     <item quantity="other">These images will be licensed under %1$s</item>
   </plurals>
+
+  <!-- Title for a notification showing upload count. -->
   <plurals name="upload_count_title">
     <item quantity="one">%1$d Upload</item>
     <item quantity="other">%1$d Uploads</item>
   </plurals>
+
+  <!-- Message when receiving shared content from another app (single or multiple files). -->
   <plurals name="receiving_shared_content">
     <item quantity="one">Receiving shared content. Processing the image might take some time depending on the size of the image and your device</item>
     <item quantity="other">Receiving shared content. Processing the images might take some time depending on the size of the images and your device</item>
   </plurals>
+
+  <!-- Bottom navigation item label for the Explore tab. -->
   <string name="navigation_item_explore">Explore</string>
+
+  <!-- Settings category for appearance-related preferences. -->
   <string name="preference_category_appearance">Appearance</string>
+
+  <!-- Settings category for general app preferences. -->
   <string name="preference_category_general">General</string>
+
+  <!-- Settings category for feedback options. -->
   <string name="preference_category_feedback">Feedback</string>
+
+  <!-- Settings category for privacy-related preferences. -->
   <string name="preference_category_privacy">Privacy</string>
+
+  <!-- App name displayed in launcher and title bars. -->
   <string name="app_name">Commons</string>
+
+  <!-- Menu item to open settings. -->
   <string name="menu_settings">Settings</string>
+
+  <!-- Label for the share intent to upload media to Commons. -->
   <string name="intent_share_upload_label">Upload to Commons</string>
+
+  <!-- Notification title shown when an upload is in progress. -->
   <string name="upload_in_progress">Upload in progress</string>
+
+  <!-- Login screen field label for username. -->
   <string name="username">Username</string>
+
+  <!-- Login screen field label for password. -->
   <string name="password">Password</string>
+
+  <!-- Login screen hint for the beta account (shown when beta flavor). -->
   <string name="login_credential">Log in to your Commons Beta account</string>
+
+  <!-- Button label to perform login. -->
   <string name="login">Log in</string>
+
+  <!-- Link to password recovery page. -->
   <string name="forgot_password">Forgot Password?</string>
+
+  <!-- Button label to open sign-up page. -->
   <string name="signup">Sign up</string>
+
+  <!-- Dialog title while logging in. -->
   <string name="logging_in_title">Logging in</string>
+
+  <!-- Dialog message while logging in. -->
   <string name="logging_in_message">Please wait…</string>
+
+  <!-- Dialog title while updating captions/descriptions. -->
   <string name="updating_caption_title">Updating captions and descriptions</string>
+
+  <!-- Dialog message while updating captions/descriptions. -->
   <string name="updating_caption_message">Please wait…</string>
+
+  <!-- Toast message on successful login. -->
   <string name="login_success">Log-in success!</string>
+
+  <!-- Toast message on failed login. -->
   <string name="login_failed">Log-in failed!</string>
+
+  <!-- Error when selected file is not found (e.g., missing after picking). -->
   <string name="upload_failed">File not found. Please try another file.</string>
+
+  <!-- Error when upload retry limit is reached. -->
   <string name="retry_limit_reached">Maximum retry limit reached! Please cancel the upload and try again</string>
+
+  <!-- Dialog title for requesting battery optimization exemption. -->
   <string name="unrestricted_battery_mode">Turn battery optimization off?</string>
+
+  <!-- Detailed explanation for why battery optimization should be turned off for uploads. -->
   <string name="suggest_unrestricted_mode">Uploading more than 3 images works more reliably when the battery optimization is turned off. Please turn battery optimization off for the Commons app from the settings for a smooth upload experience. \n\nPossible steps to turn battery optimization off:\n\nStep 1: Tap on the \'Settings\' button below.\n\nStep 2: Switch from \'Not optimized\' to \'All apps\'.\n\nStep 3: Search for \"Commons\" or \"fr.free.nrw.commons\".\n\nStep 4: Tap it and select \'Don\'t optimize\'.\n\nStep 5: Press \'Done\'.</string>
+
+  <!-- Error shown when authentication token expires. -->
   <string name="authentication_failed">Authentication failed. Please log in again.</string>
+
+  <!-- Notification when an upload starts. -->
   <string name="uploading_started">Upload started!</string>
+
+  <!-- Notification when upload is queued due to limited connection mode. -->
   <string name="uploading_queued">Upload queued (limited connection mode enabled)</string>
+
+  <!-- Notification title when upload completes successfully. -->
   <string name="upload_completed_notification_title">%1$s uploaded!</string>
+
+  <!-- Notification text when upload completes. -->
   <string name="upload_completed_notification_text">Tap to view your upload</string>
+
+  <!-- Notification title when upload starts (preparing). -->
   <string name="upload_progress_notification_title_start">Uploading file: %1$s</string>
+
+  <!-- Notification title during upload progress. -->
   <string name="upload_progress_notification_title_in_progress">%1$s uploading</string>
+
+  <!-- Notification title when upload is finishing (post-processing). -->
   <string name="upload_progress_notification_title_finishing">Finishing uploading %1$s</string>
+
+  <!-- Notification title when upload fails. -->
   <string name="upload_failed_notification_title">Failed to upload %1$s</string>
+
+  <!-- Notification title when upload is paused. -->
   <string name="upload_paused_notification_title">Uploading %1$s paused</string>
+
+  <!-- Notification subtitle when upload fails. -->
   <string name="upload_failed_notification_subtitle">Tap to view</string>
+
+  <!-- Notification subtitle when upload is paused. -->
   <string name="upload_paused_notification_subtitle">Tap to view</string>
+
+  <!-- Title for the contributions (my uploads) screen. -->
   <string name="title_activity_contributions">My Recent Uploads</string>
+
+  <!-- Status label for an upload that is queued. -->
   <string name="contribution_state_queued">Queued</string>
+
+  <!-- Status label for a failed upload. -->
   <string name="contribution_state_failed">Failed</string>
+
+  <!-- Status label for an in-progress upload, showing percentage. -->
   <string name="contribution_state_in_progress">%1$d%% complete</string>
+
+  <!-- Status label for an upload that is starting. -->
   <string name="contribution_state_starting">Uploading</string>
+
+  <!-- Menu item to upload from gallery. -->
   <string name="menu_from_gallery">From Gallery</string>
+
+  <!-- Menu item to take a photo using in-app camera. -->
   <string name="menu_from_camera">Take photo</string>
+
+  <!-- Menu item to open Nearby places view. -->
   <string name="menu_nearby">Nearby</string>
+
+  <!-- Label for the contributions content provider (used in search, etc.). -->
   <string name="provider_contributions">My uploads</string>
+
+  <!-- Menu item to copy link to a media file. -->
   <string name="menu_copy_link">Copy link</string>
+
+  <!-- Toast after copying link. -->
   <string name="menu_link_copied">The link has been copied to the clipboard</string>
+
+  <!-- Menu item to share a media file. -->
   <string name="menu_share">Share</string>
+
+  <!-- Menu item to view the file page on Commons in a browser. -->
   <string name="menu_view_file_page">View file page</string>
+
+  <!-- Hint for the title/caption field during upload (required). -->
   <string name="share_title_hint">Caption (Required)</string>
+
+  <!-- Toast when user tries to upload without a caption. -->
   <string name="add_caption_toast">Please provide a caption for this file</string>
+
+  <!-- Hint for the description field during upload. -->
   <string name="share_description_hint">Description</string>
+
+  <!-- Hint for the caption field during upload (same as title). -->
   <string name="share_caption_hint">Caption</string>
+
+  <!-- Login error due to network issues. -->
   <string name="login_failed_network">Unable to log in - network failure</string>
+
+  <!-- Login error due to too many attempts. -->
   <string name="login_failed_throttled">Too many unsuccessful attempts. Please try again in a few minutes.</string>
+
+  <!-- Login error because user is blocked on Commons. -->
   <string name="login_failed_blocked">Sorry, this user has been blocked on Commons</string>
+
+  <!-- Login error requiring 2FA code. -->
   <string name="login_failed_2fa_needed">You must provide your two factor authentication code.</string>
+
+  <!-- Login error requiring email verification code. -->
   <string name="login_failed_email_auth_needed">A login verification code has been sent to your email address. Please provide the code to log in.</string>
+
+  <!-- Generic login failure message. -->
   <string name="login_failed_generic">Log-in failed</string>
+
+  <!-- Button label on upload screen to start upload. -->
   <string name="share_upload_button">Upload</string>
+
+  <!-- Title for the dialog when uploading multiple files; ask for a set name. -->
   <string name="multiple_share_base_title">Name this set</string>
+
+  <!-- Label for modifications provider (used in search). -->
   <string name="provider_modifications">Modifications</string>
+
+  <!-- Menu item to upload a single file (in multi-select context). -->
   <string name="menu_upload_single">Upload</string>
+
+  <!-- Hint text for the categories search field. -->
   <string name="categories_search_text_hint">Search categories</string>
+
+  <!-- Hint text for the depictions search field. -->
   <string name="depicts_search_text_hint">Search for items that your media depicts (mountain, Taj Mahal, etc.)</string>
+
+  <!-- Button label to save selected categories. -->
   <string name="menu_save_categories">Save</string>
+
+  <!-- Accessibility description for the overflow menu button. -->
   <string name="menu_overflow_desc">Overflow menu</string>
+
+  <!-- Button label to refresh content. -->
   <string name="refresh_button">Refresh</string>
+
+  <!-- Button label to switch to list view. -->
   <string name="display_list_button">List</string>
+
+  <!-- Message when contributions list is empty. -->
   <string name="contributions_subtitle_zero">(No uploads yet)</string>
+
+  <!-- Error when no categories match search query. -->
   <string name="categories_not_found">No categories matching %1$s found</string>
+
+  <!-- Error when no depictions match search query. -->
   <string name="depictions_not_found">No Wikidata items matching %1$s found</string>
+
+  <!-- Message when a category has no child classes. -->
   <string name="no_child_classes">%1$s has no child classes</string>
+
+  <!-- Message when a category has no parent classes. -->
   <string name="no_parent_classes">%1$s has no parent classes</string>
+
+  <!-- Explanation shown when skipping categories. -->
   <string name="categories_skip_explanation">Add categories to make your images more discoverable on Wikimedia Commons.\nStart typing to add categories.</string>
+
+  <!-- Title of the categories selection activity. -->
   <string name="categories_activity_title">Categories</string>
+
+  <!-- Title of the settings activity. -->
   <string name="title_activity_settings">Settings</string>
+
+  <!-- Title of the sign-up activity. -->
   <string name="title_activity_signup">Sign Up</string>
+
+  <!-- Title of the featured images activity. -->
   <string name="title_activity_featured_images">Featured Images</string>
+
+  <!-- Explanation text for featured images. -->
   <string name="images_featured_explanation">Featured images are contributions by highly skilled photographers and illustrators that the Wikimedia Commons community has chosen as some of the highest quality on the site.</string>
+
+  <!-- Title of the custom selector activity. -->
   <string name="title_activity_custom_selector">Custom Selector</string>
+
+  <!-- Title of the category details activity. -->
   <string name="title_activity_category_details">Category</string>
+
+  <!-- Title of the peer review activity. -->
   <string name="title_activity_review">Peer Review</string>
+
+  <!-- Menu item to open About screen. -->
   <string name="menu_about">About</string>
+
+  <!-- About screen license text. -->
   <string name="about_license">The Wikimedia Commons app is an open-source app created and maintained by grantees and volunteers of the Wikimedia community. The Wikimedia Foundation is not involved in the creation, development, or maintenance of the app.</string>
+
+  <!-- Trademarked name, not translatable. -->
   <string name="trademarked_name" translatable="false">Wikimedia Commons</string>
+
+  <!-- About screen link to create GitHub issue. -->
   <string name="about_improve">Create a new &lt;a href=\"%1$s\"&gt;GitHub issue&lt;/a&gt; for bug reports and suggestions.</string>
+
+  <!-- About screen link to privacy policy. -->
   <string name="about_privacy_policy">Privacy policy</string>
+
+  <!-- About screen link to credits. -->
   <string name="about_credits">Credits</string>
+
+  <!-- Title of the About activity. -->
   <string name="title_activity_about">About</string>
+
+  <!-- Menu item to send feedback via email. -->
   <string name="menu_feedback">Send Feedback (via Email)</string>
+
+  <!-- Error when no email client is installed. -->
   <string name="no_email_client">No email client installed</string>
+
+  <!-- Label for recently used categories content provider. -->
   <string name="provider_categories">Recently used categories</string>
+
+  <!-- Message shown while waiting for first sync of contributions. -->
   <string name="waiting_first_sync">Waiting for first sync…</string>
+
+  <!-- Message when no uploads yet. -->
   <string name="no_uploads_yet">You have not yet uploaded any photos.</string>
+
+  <!-- Menu item to retry a failed upload. -->
   <string name="menu_retry_upload">Retry</string>
+
+  <!-- Menu item to cancel an upload. -->
   <string name="menu_cancel_upload">Cancel</string>
+
+  <!-- Hint for language search field. -->
   <string name="language_search_type_language_name">Type Language Name</string>
+
+  <!-- Section header for recent language searches. -->
   <string name="language_search_recent_searches">Recent Searches</string>
+
+  <!-- Section header for all languages. -->
   <string name="language_search_all_languages">All Languages</string>
+
+  <!-- Upload policy statement displayed before upload. -->
   <string name="media_upload_policy">By submitting this picture, I declare that this is my own work, that it does not contain copyrighted material or selfies, and otherwise adheres to &lt;a href=\"https://commons.wikimedia.org/wiki/Commons:Policies_and_guidelines\"&gt;Wikimedia Commons policies&lt;/a&gt;.</string>
+
+  <!-- Menu item to download a file. -->
   <string name="menu_download">Download</string>
+
+  <!-- Preference for default license. -->
   <string name="preference_license">Default License</string>
+
+  <!-- Checkbox label to reuse previous title/description. -->
   <string name="use_previous">Use previous title and description</string>
+
+  <!-- Preference for theme selection. -->
   <string name="preference_theme">Theme</string>
+
+  <!-- License names (various). -->
   <string name="license_name_cc_by_sa_four">Attribution-ShareAlike 4.0</string>
   <string name="license_name_cc_by_four">Attribution 4.0</string>
   <string name="license_name_cc_by_sa">Attribution-ShareAlike 3.0</string>
@@ -168,6 +430,8 @@
   <string name="license_name_cc_by_3_0">CC BY 3.0</string>
   <string name="license_name_cc_by_sa_4_0">CC BY-SA 4.0</string>
   <string name="license_name_cc_by_4_0">CC BY 4.0</string>
+
+  <!-- Tutorial screen texts. -->
   <string name="tutorial_1_text">Wikimedia Commons hosts most of the images that are used in Wikipedia.</string>
   <string name="tutorial_1_subtext">Your images help educate people around the world!</string>
   <string name="tutorial_2_text">Please upload pictures that are taken or created entirely by yourself:</string>
@@ -182,6 +446,8 @@
   <string name="tutorial_4_subtext_1">Title: Sydney Opera House</string>
   <string name="tutorial_4_subtext_2">Description: Sydney Opera House as viewed from across the bay</string>
   <string name="tutorial_4_subtext_3">Categories: Sydney Opera House from the west, Sydney Opera House remote views</string>
+
+  <!-- Welcome screen texts. -->
   <string name="welcome_wikipedia_text">Contribute your images. Help Wikipedia articles come to life!</string>
   <string name="welcome_wikipedia_subtext">Images on Wikipedia come from Wikimedia Commons.</string>
   <string name="welcome_copyright_text">Your images help educate people around the world.</string>
@@ -189,6 +455,8 @@
   <string name="welcome_final_text">You think you got it?</string>
   <string name="welcome_final_button_text">Yes!</string>
   <string name="welcome_help_button_text">More Information</string>
+
+  <!-- Media detail panel labels. -->
   <string name="detail_panel_cats_label">Categories</string>
   <string name="detail_panel_cats_loading">Loading…</string>
   <string name="detail_panel_cats_none">None selected</string>
@@ -196,19 +464,27 @@
   <string name="detail_description_empty">No description</string>
   <string name="detail_discussion_empty">No discussion</string>
   <string name="detail_license_empty">Unknown license</string>
+
+  <!-- Refresh menu item. -->
   <string name="menu_refresh">Refresh</string>
+
+  <!-- Permission dialogs. -->
   <string name="storage_permission_title">Requesting Storage Permission</string>
   <string name="read_storage_permission_rationale">Required permission: Read external storage. App cannot access your gallery without this.</string>
   <string name="write_storage_permission_rationale">Required permission: Write external storage. App cannot access your camera/gallery without this.</string>
   <string name="location_permission_title">Requesting Location Permission</string>
   <string name="in_app_camera_location_permission_title">Record location for in-app shots</string>
   <string name="in_app_camera_location_switch_pref_summary">Enable this to record location with in-app shots in case the device camera does not record it</string>
+
+  <!-- Common dialog buttons. -->
   <string name="ok">OK</string>
   <string name="warning">Warning</string>
   <string name="duplicate_file_name">Duplicate File Name found</string>
   <string name="upload">Upload</string>
   <string name="yes">Yes</string>
   <string name="no">No</string>
+
+  <!-- Media detail fields. -->
   <string name="media_detail_caption">Caption</string>
   <string name="media_detail_title">Title</string>
   <string name="media_detail_depiction">Depictions</string>
@@ -220,14 +496,24 @@
   <string name="media_detail_license">License</string>
   <string name="media_detail_coordinates">Coordinates</string>
   <string name="media_detail_coordinates_empty">None provided</string>
+
+  <!-- Beta tester invitation. -->
   <string name="become_a_tester_title">Become a Beta Tester</string>
   <string name="become_a_tester_description">Opt-in to our beta channel on Google Play and get early access to new features and bug fixes</string>
   <string name="beta_opt_in_link">https://play.google.com/apps/testing/fr.free.nrw.commons</string>
+
+  <!-- Login 2FA / email auth fields. -->
   <string name="_2fa_code">2FA Code</string>
   <string name="email_auth_code">Email verification code</string>
+
+  <!-- Logout confirmation. -->
   <string name="logout_verification">Do you really want to logout?</string>
+
+  <!-- Category navigation messages. -->
   <string name="no_subcategory_found">No subcategories found</string>
   <string name="no_parentcategory_found">No parent categories found</string>
+
+  <!-- Welcome screen image descriptions (content descriptions). -->
   <string name="welcome_image_mount_zao">Mount Zao</string>
   <string name="welcome_image_llamas">Llamas</string>
   <string name="welcome_image_rainbow_bridge">Rainbow Bridge</string>
@@ -235,7 +521,11 @@
   <string name="welcome_image_welcome_wikipedia">A schematic image of a generic Wikipedia article.</string>
   <string name="welcome_image_welcome_copyright">A drawing of a stack of papers with the copyright symbol crossed out.</string>
   <string name="welcome_image_sydney_opera_house">Sydney Opera House</string>
+
+  <!-- Generic cancel button. -->
   <string name="cancel">Cancel</string>
+
+  <!-- Navigation drawer strings. -->
   <string name="navigation_drawer_open">Open</string>
   <string name="navigation_drawer_close">Close</string>
   <string name="navigation_item_home">Home</string>
@@ -249,6 +539,8 @@
   <string name="navigation_item_info">Tutorial</string>
   <string name="navigation_item_notification">Notifications</string>
   <string name="navigation_item_review">Review</string>
+
+  <!-- Miscellaneous. -->
   <string name="no_description_found">no description found</string>
   <string name="nearby_info_menu_commons_article">Commons file page</string>
   <string name="nearby_info_menu_wikidata_article">Wikidata item</string>
@@ -256,6 +548,7 @@
   <string name="description_info">Please describe the media as much as possible: Where was it taken? What does it show? What is the context? Please describe the objects or persons. Reveal information that can not be easily guessed, for instance the time of day if it is a landscape. If the media shows something unusual, please explain what makes it unusual.</string>
   <string name="caption_info">Please write a brief description of the image. The first caption would be used as the Title for the image. Limit 255 characters.</string>
 
+  <!-- Upload problem warnings. -->
   <string name="upload_problem_exist">Potential problems with this image:</string>
   <string name="upload_problem_image_dark">Image is too dark.</string>
   <string name="upload_problem_image_blurry">Image is blurry.</string>
@@ -264,11 +557,15 @@
   <string name="upload_problem_fbmd">Please only upload pictures that you have taken by yourself. Don\'t upload pictures that you have found on other people\'s Facebook accounts.</string>
   <string name="upload_problem_do_you_continue">Do you still want to upload this picture?</string>
 
+  <!-- Connection error alert. -->
   <string name="upload_connection_error_alert_title">Connection Error</string>
   <string name="upload_connection_error_alert_detail">The upload process requires active internet access. Please check your network connection.</string>
 
+  <!-- More upload problem strings. -->
   <string name="upload_problem_image">Problems found in image</string>
   <string name="internet_downloaded">Please only upload pictures that you have taken by yourself. Don\'t upload pictures that you have downloaded from the Internet.</string>
+
+  <!-- Preferences. -->
   <string name="preferences_uploads">Uploads</string>
   <string name="use_external_storage">Save In-app shots</string>
   <string name="use_external_storage_summary">Save pictures taken with the in-app camera to your device storage</string>
@@ -286,15 +583,18 @@
   <string name="skip_login_message">You will have to log in to upload pictures in the future.</string>
   <string name="login_alert_message">Please log in to use this feature</string>
 
+  <!-- Wikitext copying. -->
   <string name="copy_wikicode">Copy the wikitext to the clipboard</string>
   <string name="wikicode_copied">The wikitext was copied to the clipboard</string>
+
+  <!-- Nearby location messages. -->
   <string name="nearby_location_not_available">Nearby might not work properly, Location not available.</string>
   <string name="nearby_showing_pins_offline">Internet unavailable. Showing only cached places.</string>
   <string name="upload_location_access_denied">Location access denied. Please set your location manually to use this feature.</string>
   <string name="location_permission_rationale_nearby">Permission required to display a list of nearby places</string>
   <string name="location_permission_rationale_explore">Permission required to display a list of nearby images</string>
 
-
+  <!-- Nearby place details. -->
   <string name="nearby_directions">Directions</string>
   <string name="nearby_wikidata">Wikidata</string>
   <string name="nearby_wikipedia">Wikipedia</string>
@@ -311,16 +611,13 @@
   <string name="about_translate_title">Languages</string>
   <string name="about_translate_message">Select the language that you would like to submit translations for</string>
   <string name="about_translate_proceed">Proceed</string>
-
   <string name="about_translate_cancel">Cancel</string>
   <string name="retry">Retry</string>
   <string name="showcase_view_whole_nearby_activity">These are the places near you that need pictures to illustrate their Wikipedia articles.\n\nClicking on \'SEARCH THIS AREA\' locks the map and launches a nearby search around that location.</string>
   <string name="showcase_view_needs_photo">This place needs a photo.</string>
   <string name="showcase_view_has_photo">This place already has a photo.</string>
   <string name="showcase_view_no_longer_exists">This place no longer exists.</string>
-
   <string name="no_images_found">No images found!</string>
-
   <string name="error_loading_images">Error occurred while loading images.</string>
   <string name="image_uploaded_by">Uploaded by: %1$s</string>
   <string name="block_notification_title">Blocked</string>
@@ -337,7 +634,6 @@
   <string name="search_tab_title_media">Media</string>
   <string name="search_tab_title_categories">Categories</string>
   <string name="search_tab_title_depictions">Items</string>
-
   <string name="explore_tab_title_featured">Featured</string>
   <string name="explore_tab_title_mobile">Uploaded via mobile</string>
   <string name="explore_tab_title_map">Map</string>
@@ -370,6 +666,7 @@
   <string name="rotate">Rotate</string>
   <string name="crop">Crop</string>
 
+  <!-- Nearby errors. -->
   <string name="error_fetching_nearby_places">Could not load nearby places</string>
   <string name="no_pictures_in_this_area">No pictures in this area</string>
   <string name="no_nearby_places_around">No nearby places around</string>
@@ -380,8 +677,10 @@
   <string name="delete_search_dialog">Do you want to delete this search?</string>
   <string name="search_history_deleted">Search history deleted</string>
 
+  <!-- Deletion and achievements. -->
   <string name="nominate_delete">Nominate For Deletion</string>
   <string name="delete">Delete</string>
+
   <string name="Achievements">Achievements</string>
   <string name="Profile">Profile</string>
   <string name="badges">Badges</string>
